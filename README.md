@@ -1,0 +1,19 @@
+# Hi, I'm Crazysarah 👋
+
+Homelab 玩家 · 游戏开发 · 自建服务折腾者。用粤语写嘢，喺度记录我嘅技术生活。
+
+## 📝 Blog
+
+技术笔记同实战记录，欢迎嚟坐：
+
+**🌐 [blog.crazysarah.top](https://blog.crazysarah.top)**
+
+近期文章：
+- [PVE 运维懒人包：两个 AI 专家帮你管 Proxmox](https://blog.crazysarah.top/posts/2026-12-09-pve-expert-agents/)
+- [整咗個 Cloudflare 多人電子白板](https://blog.crazysarah.top/posts/2026-11-09-cf-whiteboard/)
+
+## 🛠️ Projects
+
+- **[cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)** — Cloudflare Workers + Durable Objects 多人实时电子白板（WebSocket Hibernation + WebRTC 语音）
+- **麻将智多fun** — Balatro × 麻将融合玩法（web + Godot 双版本开发中）
+- **Homelab** — PVE 虚拟化 + Docker 服务矩阵（闲鱼 AI 监控、青龙自动化、CF Pages 博客）
