@@ -16,4 +16,4 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 
 - **[cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)** — Cloudflare Workers + Durable Objects 多人实时电子白板（WebSocket Hibernation + WebRTC 语音）
 - **麻将智多fun** — 麻将创新玩法（web + Godot 双版本开发中）
-- **Homelab** — PVE 虚拟化 + Docker 服务矩阵（闲鱼 AI 监控、青龙自动化、CF Pages 博客）
+- **Homelab** — PVE 虚拟化 + LXC + Docker 服务矩阵（Openclaw、闲鱼 AI 监控、青龙自动化、CF Pages 博客）
