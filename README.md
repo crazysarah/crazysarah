@@ -11,7 +11,7 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 近期文章：
 - [PVE 运维懒人包：两个 AI 专家帮你管 Proxmox](https://blog.crazysarah.top/posts/2026-12-09-pve-expert-agents/)
 - [服务器管理神器 Nexterm：SSH / RDP / PVE 一个面板全搞定](https://blog.crazysarah.top/posts/2026-12-10-nexterm-recommend/)
-- [SSD 代替 HBM：Kimi 的那条「以存代算」路线，和一场容易认错的热搜](https://blog.crazysarah.top/posts/2026-12-15-ssd-replace-hbm/)
+- [30 分钟复刻 Skydive：拆得掉的是客户端，拆不掉的是那套实时接口](https://blog.crazysarah.top/posts/2026-12-21-skydive-freefall/)
 
 ## 🛠️ Projects
 
