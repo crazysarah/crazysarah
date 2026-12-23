@@ -32,6 +32,11 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 
 点链接 → 登入 WorkBuddy → 订阅后直接对话使用：开机房、调 LXC、查日志、做备份、配 Cloudflare、排障开发板，讲一句就帮你搞定，不用自己部署、不用配 API key。
 
+**免费 · 赚D人气**
+🛠️ **开发板运维专家** —— 深耕 RK 全系开发板运维：系统部署、固件烧写、内核设备树、NPU 推理与远程排障，从选型到上线全程护航。微信扫码直接用：
+
+<p align="center"><img src="https://raw.githubusercontent.com/crazysarah/crazysarah/main/assets/dev-board-expert.png" width="300" alt="开发板运维专家 扫码免费使用"></p>
+
 ## 🛠️ Projects
 
 - **[cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)** — Cloudflare Workers + Durable Objects 多人实时电子白板（WebSocket Hibernation + WebRTC 语音）
