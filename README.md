@@ -14,7 +14,7 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 - [30 分钟复刻 Skydive：拆得掉的是客户端，拆不掉的是那套实时接口](https://blog.crazysarah.top/posts/2026-12-21-skydive-freefall/)
 
 
-## 🤖 PVE AI 专家（付费）
+## 🤖 PVE AI 专家（一次性收费）
 
 自己做咗 **两个 PVE AI 专家智能体**，跑在 WorkBuddy 平台上，帮你管 Proxmox：
 
