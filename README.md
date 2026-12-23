@@ -18,8 +18,8 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 
 自己做咗 **两个 PVE AI 专家智能体**，跑在 WorkBuddy 平台上，帮你管 Proxmox：
 
-- [🚀 PVE AI 专家 · 入口一](https://www.workbuddy.cn/share/asset?shareCode=nkiXY17BzCdEL86284QcOI&sig=r_ozS7fPVEEJ8wBP)
-- [🚀 PVE AI 专家 · 入口二](https://www.workbuddy.cn/share/asset?shareCode=olKw1HcHAYnFQq6MWMJMsp&sig=QIFkPmixS9lKwfHL)
+- [🔧 PVE 虚拟化运维](https://www.workbuddy.cn/share/asset?shareCode=nkiXY17BzCdEL86284QcOI&sig=r_ozS7fPVEEJ8wBP)
+- [🚀 PVE 一键部署专家](https://www.workbuddy.cn/share/asset?shareCode=olKw1HcHAYnFQq6MWMJMsp&sig=QIFkPmixS9lKwfHL)
 
 点链接 → 登入 WorkBuddy → 直接对话就能用：开机房、调 LXC、查日志、做备份，讲一句就帮你搞定，不用自己部署、不用配 API key。觉得有用的话，欢迎试用并给个 ⭐ 支持！
 
