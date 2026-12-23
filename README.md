@@ -17,11 +17,11 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 ## 🤖 WorkBuddy 智能体
 
 **免费 · 赚D人气**
-🛠️ **开发板运维专家** —— 深耕 RK 全系开发板运维：系统部署、固件烧写、内核设备树、NPU 推理与远程排障，从选型到上线全程护航。微信扫码直接用：
+🛠️ **[开发板运维专家](https://www.workbuddy.cn/share/asset?shareCode=1lV8S36J3rDeqgVtoRLhQF&sig=ArWcHHvMN6l8l1fD)** —— 深耕 RK 全系开发板运维：系统部署、固件烧写、内核设备树、NPU 推理与远程排障，从选型到上线全程护航。点链接直达，或微信扫码：
 
-<p align="center"><img src="https://raw.githubusercontent.com/crazysarah/crazysarah/main/assets/dev-board-expert.png" width="300" alt="开发板运维专家 扫码免费使用"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/crazysarah/crazysarah/main/assets/dev-board-qr.png" width="280" alt="开发板运维专家 小程序二维码"></p>
 
-**付费服务**
+**一次性付费**
 
 自己做咗一批专家智能体，跑在 WorkBuddy 平台上，订阅后直接对话使用，**终身更新维护、持续版本迭代**：
 
