@@ -12,7 +12,6 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 - [WorkBuddy 智能体合集：7 个运维与部署专家（含 1 个免费）](https://blog.crazysarah.top/posts/2026-12-23-workbuddy-agents-collection/)
 - [3 块钱训一个大模型：MiniMind 把 LLM 全链路裸奔给你看](https://blog.crazysarah.top/posts/2026-12-23-minimind-3-yuan/)
 - [45 秒、0.11 元一秒、满屏跨界对决：Kling 4.5 爆火之后，AI 视频为何一夜看腻](https://blog.crazysarah.top/posts/2026-12-23-kling45-homogenization/)
-- [30 分钟复刻 Skydive：拆得掉的是客户端，拆不掉的是那套实时接口](https://blog.crazysarah.top/posts/2026-12-21-skydive-freefall/)
 
 
 ## 🤖 WorkBuddy 智能体
