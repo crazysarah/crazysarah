@@ -14,15 +14,23 @@ Homelab 玩家 · 游戏开发 · 自建服务折腾佬。用粤语写嘢，喺�
 - [30 分钟复刻 Skydive：拆得掉的是客户端，拆不掉的是那套实时接口](https://blog.crazysarah.top/posts/2026-12-21-skydive-freefall/)
 
 
-## 🤖 PVE AI 专家（一次性收费）
+## 🤖 WorkBuddy 智能体（付费服务）
 
-自己做咗 **两个 PVE AI 专家智能体**，跑在 WorkBuddy 平台上，帮你管 Proxmox：
+自己做咗一批专家智能体，跑在 WorkBuddy 平台上，订阅后直接对话使用，**终身更新维护、持续版本迭代**：
 
+**Homelab / PVE**
 - [🔧 PVE 虚拟化运维](https://www.workbuddy.cn/share/asset?shareCode=nkiXY17BzCdEL86284QcOI&sig=r_ozS7fPVEEJ8wBP)
 - [🚀 PVE 一键部署专家](https://www.workbuddy.cn/share/asset?shareCode=olKw1HcHAYnFQq6MWMJMsp&sig=QIFkPmixS9lKwfHL)
 
-点链接 → 登入 WorkBuddy → 订阅后直接对话使用：开机房、调 LXC、查日志、做备份，讲一句就帮你搞定，不用自己部署、不用配 API key。
+**云与部署**
+- [☁️ Cloudflare 解决方案工程师](https://www.workbuddy.cn/share/asset?shareCode=inlCgke2nTqFQotgz3NwxU&sig=6NKD2o16GQk-oT38)
+- [🌐 Caddy 部署运维专家](https://www.workbuddy.cn/share/asset?shareCode=NTXTdgr5RZD5duaEkytAgY&sig=38r1QQseCGW9w4ee)
+- [🐙 Octop 私有部署运维开发专家](https://www.workbuddy.cn/share/asset?shareCode=USBeeU6ubRIfekFCoMH909&sig=YBX2US1Ui_cMmtww)
 
+**效率工具**
+- [🛠️ 开发工具速查顾问](https://www.workbuddy.cn/share/asset?shareCode=Jcuk9QxaFOrCYtDQSRSzmB&sig=QP_ORjPOTjkxiFwl)
+
+点链接 → 登入 WorkBuddy → 订阅后直接对话使用：开机房、调 LXC、查日志、做备份、配 Cloudflare、排障开发板，讲一句就帮你搞定，不用自己部署、不用配 API key。
 ## 🛠️ Projects
 
 - **[cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)** — Cloudflare Workers + Durable Objects 多人实时电子白板（WebSocket Hibernation + WebRTC 语音）
